@@ -1,0 +1,16 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "ACRWC LLC",
+    "domain": "voice.acrwcllc.com",
+    "logo_uri": "https://voice.acrwcllc.com/assets/logo.jpg"
+  },
+  "apis": [
+    {
+      "type": "openapi",
+      "url": "https://acrwc-poppy.acrwc.workers.dev/openapi.json",
+      "description": "Signed-out inquiry API for ACRWC LLC's After-Hours AI Receptionist for truck parts distributors (inbound calls only): list services and submit an inquiry (POST /inquiries). Inquiry only; no prices and no payment. Get your user's explicit consent before submitting; a person replies by email, and no price or commitment is given automatically."
+    }
+  ],
+  "web": {}
+}
